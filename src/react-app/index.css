@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 160 10% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 160 10% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 10% 10%;
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 20% 96%;
+    --secondary-foreground: 160 10% 10%;
+    --muted: 150 10% 96%;
+    --muted-foreground: 160 5% 45%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 60 9.1% 97.8%;
+    --border: 150 10% 90%;
+    --input: 150 10% 90%;
+    --ring: 160 84% 39%;
+    --radius: 0.5rem;
+    --chart-1: 160 70% 45%;
+    --chart-2: 160 60% 55%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 160 50% 35%;
+    --chart-5: 38 70% 60%;
+    --sidebar: 150 20% 98%;
+    --sidebar-foreground: 160 10% 10%;
+    --sidebar-primary: 160 84% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 20% 96%;
+    --sidebar-accent-foreground: 160 10% 10%;
+    --sidebar-border: 150 10% 90%;
+    --sidebar-ring: 160 84% 39%;
+  }
+
+  .dark {
+    --background: 160 15% 5%;
+    --foreground: 0 0% 98%;
+    --card: 160 10% 10%;
+    --card-foreground: 0 0% 98%;
+    --popover: 160 10% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 160 84% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 160 10% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 160 8% 15%;
+    --muted-foreground: 160 5% 60%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72.2% 50.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 100% / 10%;
+    --input: 0 0% 100% / 15%;
+    --ring: 160 84% 45%;
+    --chart-1: 160 70% 50%;
+    --chart-2: 160 60% 60%;
+    --chart-3: 38 92% 55%;
+    --chart-4: 160 50% 40%;
+    --chart-5: 38 70% 65%;
+    --sidebar: 160 10% 10%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 160 84% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 160 8% 15%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 0 0% 100% / 10%;
+    --sidebar-ring: 160 84% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Inter Variable", "Inter", system-ui, sans-serif;
+  }
+
+  button:not([disabled]),
+  [role="button"]:not([disabled]) {
+    cursor: pointer;
+  }
+}
